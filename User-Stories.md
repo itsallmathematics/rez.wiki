@@ -14,6 +14,13 @@
 
 # Examples
 
-Example cmd: `python3 rez.py --existing [file] --template elegantResume.t --out sampleResume.docx`
+Create new profile:
+`python3 rez.py --build-profile`
+
+Load profile from existing file:
+`python3 rez.py --load-profile`
+
+Create Document from existing profile:
+`python3 rez.py --existing [file] --template elegantResume.t --out sampleResume.docx`
 
 The above command will take as input a specific file, parse it, extract/load the data into a Profile, then create a resume Document based off of elegantResume.t in format .docx.
