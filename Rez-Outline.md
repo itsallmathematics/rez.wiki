@@ -6,7 +6,7 @@ A Profile represents "your resume data." Note that it is separate from a Templat
 
 The relationship looks like this:
 
-`Profile -> Template -> Document`
+`User input/pre-existing file -> Profile -> Template -> Document`
 
 ## Template
 
